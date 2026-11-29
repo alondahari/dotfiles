@@ -5,4 +5,5 @@ run_after_configure_plugin_package_downloads.js
 {{- end }}
 {{- if not .mac }}
 Library/LaunchAgents/com.github.package-download-defaults.plist
+Library/LaunchAgents/com.github.copilot.work-dashboard.plist
 {{- end }}
