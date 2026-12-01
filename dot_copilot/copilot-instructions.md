@@ -118,11 +118,13 @@ After pushing changes and opening or updating a PR, or whenever I ask to verify 
 
 When I post a Review Lab (RL) URL to a session, use RL instead of a dedicated Codespace to verify the related PR. Codespaces remain the default for all other verification.
 
-- First open https://github.com in the app's browser canvas and hand the browser to me to sign in as my own GitHub account; wait. Never enter, request, or store my passwords, MFA codes, or other credentials. Only after github.com sign-in is confirmed, navigate that same browser session to the exact RL URL.
-- After I sign in, drive that same browser session to exercise the actual behavior the PR changes. Confirm the correct PR first; ask if it is unclear.
-- Capture screenshots and a video of the real RL UI that clearly show the exercised change. The real-app, not-Storybook evidence rules above still apply. Keep sign-in, credentials, tokens, and other sensitive data out of recordings.
+- Prefer the repository's existing Playwright tooling to drive and record a real browser. Check that browser control and video recording actually work; installed Playwright alone does not establish a usable authenticated recording workflow. A missing video action in the app's browser canvas is not a recording blocker: check existing Playwright recording capability before declaring video unavailable.
+- First open https://github.com in that user-accessible browser and hand it to me to sign in as my own GitHub account; wait. Never enter, request, or store my passwords, MFA codes, or other credentials. Keep recording off during sign-in. Only after github.com sign-in is confirmed, navigate that same signed-in browser session to the exact RL URL.
+- Use that same signed-in browser for hands-on verification of the actual behavior the PR changes. Confirm the correct PR and deployed UI revision before capturing evidence; ask if either is unclear.
+- Capture screenshots and video of meaningful interactions that demonstrate the change in the real RL UI, not Storybook or decorative media. Keep sign-in, credentials, tokens, and other sensitive data out of all evidence. Finalize and replay recordings, inspect screenshots, and save the evidence outside RL before releasing it; honor any caller-supplied release instructions.
+- If Playwright recording is unavailable, use the app's screenshot-only browser canvas as a fallback, with the same human-only sign-in rules. Report the specific recording limitation and any behavior screenshots cannot demonstrate; do not claim video was captured or that incomplete evidence fully verifies the change.
 - When done, post one concise top-level validation comment on that PR with the evidence inline, the outcome, short repro steps, and any limitations. This comment is distinct from inline code-review comments and does not change the review-reply rules.
-- Preserve normal tool and skill approval prompts. If browser control, capture, or upload is unavailable or fails, report exactly what failed and what remains; never fabricate evidence or claim unperformed validation.
+- Preserve normal tool, skill, and publication approval prompts. If browser control, capture, or upload is unavailable or fails, report exactly what failed and what remains; never fabricate evidence or claim unperformed validation.
 
 ## System Configuration
 
