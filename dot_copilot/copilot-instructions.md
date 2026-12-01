@@ -121,7 +121,7 @@ After pushing changes and opening or updating a PR, or whenever I ask to verify 
 
 When I post a Review Lab (RL) URL to a session, use RL instead of a dedicated Codespace to verify the related PR. Codespaces remain the default for all other verification.
 
-- Open that exact URL in the app's browser canvas. If sign-in is needed, hand the browser to me and wait; never enter, request, or store my passwords, MFA codes, or other credentials.
+- First open https://github.com in the app's browser canvas and hand the browser to me to sign in as my own GitHub account; wait. Never enter, request, or store my passwords, MFA codes, or other credentials. Only after github.com sign-in is confirmed, navigate that same browser session to the exact RL URL.
 - After I sign in, drive that same browser session to exercise the actual behavior the PR changes. Confirm the correct PR first; ask if it is unclear.
 - Capture screenshots and a video of the real RL UI that clearly show the exercised change. The real-app, not-Storybook evidence rules above still apply. Keep sign-in, credentials, tokens, and other sensitive data out of recordings.
 - When done, post one concise top-level validation comment on that PR with the evidence inline, the outcome, short repro steps, and any limitations. This comment is distinct from inline code-review comments and does not change the review-reply rules.
