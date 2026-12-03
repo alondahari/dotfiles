@@ -6,4 +6,5 @@ run_after_configure_plugin_package_downloads.js
 {{- if not .mac }}
 Library/LaunchAgents/com.github.package-download-defaults.plist
 Library/LaunchAgents/com.github.copilot.work-dashboard.plist
+Library/LaunchAgents/local.seventeenlands.plist
 {{- end }}
